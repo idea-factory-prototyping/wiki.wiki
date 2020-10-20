@@ -1,0 +1,50 @@
+# Paper Resource Bank with Hyperlinks
+Titles of papers, Important pieces are indicated with *, **, or *** according to their importance
+## Ontology visualization
+<details>
+<summary>Click Here to expand</summary>
+
+* [*Multi-source knowledge integration based on machine learning algorithms for domain ontology](https://link.springer.com/article/10.1007/s00521-018-3806-5)
+* [A Summarization System for Scientific Documents](https://www.aclweb.org/anthology/D19-3036.pdf)
+* [Abstractive summarization: An overview of the state of the art](https://www.sciencedirect.com/science/article/abs/pii/S0957417418307735)
+* [A survey of ontology learning techniques and applications](https://academic.oup.com/database/article/doi/10.1093/database/bay101/5116160)
+* [Towards Adaptive Ontology Visualization — Predicting User Success from Behavioral Data](https://www.worldscientific.com/doi/10.1142/S1793351X1940018X)
+* [Automatic ontology construction from text: a review from shallow to deep learning trend](https://link.springer.com/article/10.1007/s10462-019-09782-9)
+* [On the Integration of Knowledge Graphs into Deep Learning Models for a More Comprehensible AI](https://www.mdpi.com/2078-2489/11/2/122/htm)
+* [**Ontology visualization methods and tools: a survey of the state of the art (forward cited)](https://www.cambridge.org/core/journals/knowledge-engineering-review/article/ontology-visualization-methods-and-tools-a-survey-of-the-state-of-the-art/5EA8C64D7DF60A84F6D2B7B9A09B6E6A)
+* [**Visualization and analysis of schema and instances of ontologies for improving user tasks and knowledge discovery](https://www.sciencedirect.com/science/article/pii/S1045926X17302458#fig0001)
+* [***ConceptScope: Organizing and Visualizing Knowledge in Documents based on Domain Ontology](https://arxiv.org/pdf/2003.05108.pdf)
+* [***OntoPlot: A Novel Visualisation for Non-hierarchical Associations in Large Ontologies](https://ieeexplore.ieee.org/abstract/document/8809833)
+* [***GizMO -- A Customizable Representation Model for Graph-Based Visualizations of Ontologies](https://dl.acm.org/doi/abs/10.1145/3360901.3364431)
+* [Neural Question Generation from Text: A Preliminary Study](https://arxiv.org/pdf/1704.01792.pdf)
+* [**A Systematic Review of Automatic Question Generation for Educational Purposes](https://link.springer.com/article/10.1007/s40593-019-00186-y)
+
+</details>
+
+## Question Generation
+<details>
+<summary>Click Here to expand</summary>
+
+* [Stay Hungry, Stay Focused: Generating Informative and Specific Questions in Information-Seeking Conversations](https://arxiv.org/abs/2004.14530)
+* [Asking Questions the Human Way: Scalable Question-Answer Generation from Text Corpus](https://dl.acm.org/doi/abs/10.1145/3366423.3380270)
+* [Reinforcement Learning Based Graph-to-Sequence Model for Natural Question Generation](https://arxiv.org/abs/1908.04942)
+* [Joint Learning of Question Answering and Question Generation](https://ieeexplore.ieee.org/abstract/document/8636251)
+* [Ask to Learn: A Study on Curiosity-driven Question Generation](https://www.semanticscholar.org/paper/Ask-to-Learn%3A-A-Study-on-Curiosity-driven-Question-Scialom-Staiano/3d59b1bb545f544ab6c6ed7ab0d0ddd8610533b1)
+* [*Conference paper*: Semantics-Reinforced Networks for Question Generation](https://ecai2020.eu/papers/1579_paper.pdf)
+* [Semantic Graphs for Generating Deep Questions](https://www.aclweb.org/anthology/2020.acl-main.135/)
+* [Populating the knowledge base of a conversational agent: human vs. machine](https://dl.acm.org/doi/abs/10.1145/3297280.3297380)
+* [**Review**: **Automatic question generation](https://onlinelibrary.wiley.com/doi/pdf/10.1002/widm.1382)
+* [**Review**: A Systematic Review of Automatic Question Generation for Educational Purposes](https://link.springer.com/article/10.1007/s40593-019-00186-y)
+* [ERNIE-GEN: An Enhanced Multi-Flow Pre-training and Fine-tuning Framework for Natural Language Generation](https://arxiv.org/pdf/2001.11314.pdf)
+
+</details>
+
+## Category theory and ontology logs
+<details>
+<summary>Click Here to expand</summary>
+
+* [Ologs: A Categorical Framework for Knowledge Representation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0024274)
+* [*Knowledge Representation in Bicategories of Relations](https://arxiv.org/pdf/1706.00526.pdf)
+* [*A proposal for ontology formalization based on category theory](https://www.lume.ufrgs.br/bitstream/handle/10183/190183/001088666.pdf?sequence=1&isAllowed=y)
+
+</details>
