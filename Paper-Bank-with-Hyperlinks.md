@@ -1,5 +1,6 @@
 # Paper Resource Bank with Hyperlinks
 Titles of papers, Important pieces are indicated with *, **, or *** according to their importance
+
 ## Ontology visualization
 <details>
 <summary>Click Here to expand</summary>
@@ -35,6 +36,7 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [Populating the knowledge base of a conversational agent: human vs. machine](https://dl.acm.org/doi/abs/10.1145/3297280.3297380)
 * [**Review**: **Automatic question generation](https://onlinelibrary.wiley.com/doi/pdf/10.1002/widm.1382)
 * [**Review**: A Systematic Review of Automatic Question Generation for Educational Purposes](https://link.springer.com/article/10.1007/s40593-019-00186-y)
+* [**Review**: A literature review on question answering techniques, paradigms and systems](https://www.sciencedirect.com/science/article/pii/S131915781830082X)
 * [ERNIE-GEN: An Enhanced Multi-Flow Pre-training and Fine-tuning Framework for Natural Language Generation](https://arxiv.org/pdf/2001.11314.pdf)
 
 </details>
@@ -54,5 +56,18 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 <summary>Click Here to expand</summary>
 
 * [Attention is All You Need](https://paperswithcode.com/paper/attention-is-all-you-need)
+* [** **Review**: A survey on neural relation extraction](https://engine.scichina.com/publisher/scp/journal/SCTS/63/10/10.1007/s11431-020-1673-6?slug=fulltext)
+* [**Review**: Pre-trained models for natural language processing: A survey](https://link.springer.com/article/10.1007/s11431-020-1647-3)
+* [**Review**: Recent advances of neural text generation: Core tasks, datasets, models and challenges](https://link.springer.com/article/10.1007/s11431-020-1622-y)
+* [**Review**: Progress in Neural NLP: Modeling, Learning, and Reasoning](https://www.sciencedirect.com/science/article/pii/S2095809919304928)
+* [**Review**: A review: Knowledge reasoning over knowledge graph](https://www.sciencedirect.com/science/article/pii/S0957417419306669)
+* [** **Review**: Graph-Based Text Representation and Matching: A Review of the State of the Art and Future Challenges](https://ieeexplore.ieee.org/abstract/document/9088989)
+* [**Review**: Review of Text Classification Methods on Deep Learning](https://www.techscience.com/cmc/v63n3/38877)
+* [**Review**: Text Classification Algorithms: A Survey](https://www.mdpi.com/2078-2489/10/4/150)
+* [Understanding the evolution of a scientific field by clustering and visualizing knowledge graphs](https://journals.sagepub.com/doi/full/10.1177/0165551520937915)
+* [Data summarization: a survey](https://link.springer.com/article/10.1007/s10115-018-1183-0)
+* [**Review**: A survey of ontology learning techniques and applications](https://academic.oup.com/database/article/doi/10.1093/database/bay101/5116160)
+
+
 
 </details>
