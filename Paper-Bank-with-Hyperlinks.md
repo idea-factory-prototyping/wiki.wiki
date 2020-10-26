@@ -48,3 +48,11 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [*A proposal for ontology formalization based on category theory](https://www.lume.ufrgs.br/bitstream/handle/10183/190183/001088666.pdf?sequence=1&isAllowed=y)
 
 </details>
+
+## General related ML topics
+<details>
+<summary>Click Here to expand</summary>
+
+* [Attention is All You Need](https://paperswithcode.com/paper/attention-is-all-you-need)
+
+</details>
