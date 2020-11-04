@@ -19,7 +19,6 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [***GizMO -- A Customizable Representation Model for Graph-Based Visualizations of Ontologies](https://dl.acm.org/doi/abs/10.1145/3360901.3364431)
 * [Neural Question Generation from Text: A Preliminary Study](https://arxiv.org/pdf/1704.01792.pdf)
 * [**A Systematic Review of Automatic Question Generation for Educational Purposes](https://link.springer.com/article/10.1007/s40593-019-00186-y)
-
 </details>
 
 ## Question Generation
@@ -38,7 +37,6 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [**Review**: A Systematic Review of Automatic Question Generation for Educational Purposes](https://link.springer.com/article/10.1007/s40593-019-00186-y)
 * [**Review**: A literature review on question answering techniques, paradigms and systems](https://www.sciencedirect.com/science/article/pii/S131915781830082X)
 * [ERNIE-GEN: An Enhanced Multi-Flow Pre-training and Fine-tuning Framework for Natural Language Generation](https://arxiv.org/pdf/2001.11314.pdf)
-
 </details>
 
 ## Category theory and ontology logs
@@ -48,7 +46,6 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [Ologs: A Categorical Framework for Knowledge Representation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0024274)
 * [*Knowledge Representation in Bicategories of Relations](https://arxiv.org/pdf/1706.00526.pdf)
 * [*A proposal for ontology formalization based on category theory](https://www.lume.ufrgs.br/bitstream/handle/10183/190183/001088666.pdf?sequence=1&isAllowed=y)
-
 </details>
 
 ## General related ML topics
@@ -67,7 +64,21 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [Understanding the evolution of a scientific field by clustering and visualizing knowledge graphs](https://journals.sagepub.com/doi/full/10.1177/0165551520937915)
 * [Data summarization: a survey](https://link.springer.com/article/10.1007/s10115-018-1183-0)
 * [**Review**: A survey of ontology learning techniques and applications](https://academic.oup.com/database/article/doi/10.1093/database/bay101/5116160)
+</details>
 
+## Semantic spaces
+<details>
+<summary>Click Here to expand</summary>
 
+* [A Systematic Study of Semantic Vector Space Model Parameters](https://www.aclweb.org/anthology/W14-1503.pdf)
+* [**Review**: Characterizing semantic space: Neighborhood effects in word recognition](https://link.springer.com/article/10.3758%2FBF03196189)
+* [SimLex-999: Evaluating Semantic Models With (Genuine) Similarity Estimation](https://www.mitpressjournals.org/doi/full/10.1162/COLI_a_00237)
+* [Topic2Vec: Learning Distributed Representations of Topics](https://arxiv.org/pdf/1506.08422.pdf)
+* [**Collaboratively Improving Topic Discovery and Word Embeddings by Coordinating Global and Local Contexts](https://dl.acm.org/doi/abs/10.1145/3097983.3098009)
+* [**Review**: Vector-Space Models of Semantic Representation From a Cognitive Perspective: A Discussion of Common Misconceptions](https://journals.sagepub.com/doi/full/10.1177/1745691619861372)
+* [**Review**: A Survey on Context Learning](https://ieeexplore.ieee.org/abstract/document/7580601)
+* [_Useful chapter of textbook_: Vector Semantics and Embeddings](https://web.stanford.edu/~jurafsky/slp3/6.pdf)
+* [Old highly cited paper: Visualizing knowledge domains](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/aris.1440370106)
+* [Principal Word Vectors](https://arxiv.org/abs/2007.04629)
 
 </details>
