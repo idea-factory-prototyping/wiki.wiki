@@ -80,6 +80,7 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [_Useful chapter of textbook_: Vector Semantics and Embeddings](https://web.stanford.edu/~jurafsky/slp3/6.pdf)
 * [Old highly cited paper: Visualizing knowledge domains](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/aris.1440370106)
 * [Principal Word Vectors](https://arxiv.org/abs/2007.04629)
+* [**Overview**: Representing Words in Vector Space and Beyond](https://link.springer.com/chapter/10.1007/978-3-030-25913-6_5)
 
 <details> 
 <summary>Quantum Related papers</summary>
@@ -89,7 +90,17 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [Semantic Oscillations: Encoding Context and Structure in Complex Valued Holographic Vectors](https://www.aaai.org/ocs/index.php/FSS/FSS10/paper/view/2277/2680)
 * [On using a quantum physics formalism for multidocument summarization](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/asi.21713)
 * [A Quantum-Theoretic Approach to Distributional Semantics](https://www.aclweb.org/anthology/N13-1105.pdf)
-* []()
+* [A Quantum Many-body Wave Function Inspired Language Modeling Approach](https://dl.acm.org/doi/abs/10.1145/3269206.3271723)
+* [Semantic Composition Inspired by Quantum Measurement](https://link.springer.com/chapter/10.1007/978-3-319-15931-7_4)
+* [Semantic Hilbert Space for Text Representation Learning](https://dl.acm.org/doi/abs/10.1145/3308558.3313516?casa_token=_fe6fhE12zkAAAAA:kfdjgbio77f_BgeOk4qYrdtG-V_AE8CFbvbGSPZIvxyob6-1vvl5pW8zejwSROsmuPm_09dQZOM4)
+* [Meaning updating of density matrices](https://arxiv.org/pdf/2001.00862.pdf)
+* [Modelling Lexical Ambiguity with Density Matrices](https://arxiv.org/pdf/2010.05670.pdf)
+* [**Review**: A Survey of Quantum Theory Inspired Approaches to Information Retrieval](https://dl.acm.org/doi/abs/10.1145/3402179?casa_token=vFsRtYkH73wAAAAA:DThCq_mT81wNYlHXN15oH3BIjE9BvIMHGq_rzRhF4uNRmvd9XkFg5gqrk6fGrGkXxE_PCtCuQEc5)
+* [Special Issue Semantic Spaces at the intersection of NLP, Physics, and Cognitive Science (SemSpace 2019)](http://www.collegepublications.co.uk/downloads/ifcolog00041.pdf#page=10)
+* [A Quantum Expectation Value Based Language Model with Application to Question Answering](https://www.mdpi.com/1099-4300/22/5/533)
+* [Quantum-inspired Complex Word Embedding](https://arxiv.org/pdf/1805.11351.pdf)
+* [Quantum Inspired Word Representation and Computation](https://arxiv.org/pdf/2004.02705.pdf)
+
 
 </details>
 
