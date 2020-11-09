@@ -81,4 +81,16 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [Old highly cited paper: Visualizing knowledge domains](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/aris.1440370106)
 * [Principal Word Vectors](https://arxiv.org/abs/2007.04629)
 
+<details> 
+<summary>Quantum Related papers</summary>
+
+* [Semantic space: Bridging the divide between cognitive science, information processing technology and quantum mechanics](https://ieeexplore.ieee.org/abstract/document/4631529)
+* [Semantic Spaces: Measuring the Distance between Different Subspaces](https://link.springer.com/chapter/10.1007/978-3-642-00834-4_19)
+* [Semantic Oscillations: Encoding Context and Structure in Complex Valued Holographic Vectors](https://www.aaai.org/ocs/index.php/FSS/FSS10/paper/view/2277/2680)
+* [On using a quantum physics formalism for multidocument summarization](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/asi.21713)
+* [A Quantum-Theoretic Approach to Distributional Semantics](https://www.aclweb.org/anthology/N13-1105.pdf)
+* []()
+
+</details>
+
 </details>
