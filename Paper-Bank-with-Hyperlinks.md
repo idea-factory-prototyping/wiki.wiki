@@ -81,6 +81,7 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [Old highly cited paper: Visualizing knowledge domains](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/aris.1440370106)
 * [Principal Word Vectors](https://arxiv.org/abs/2007.04629)
 * [**Overview**: Representing Words in Vector Space and Beyond](https://link.springer.com/chapter/10.1007/978-3-030-25913-6_5)
+* [**Review**: Measurement of Text Similarity: A Survey](https://www.mdpi.com/2078-2489/11/9/421)
 
 <details> 
 <summary>Quantum Related papers</summary>
