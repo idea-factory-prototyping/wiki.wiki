@@ -25,45 +25,45 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 <details>
 <summary>Click Here to expand</summary>
 
-* [Stay Hungry, Stay Focused: Generating Informative and Specific Questions in Information-Seeking Conversations](https://arxiv.org/abs/2004.14530)
-* [Asking Questions the Human Way: Scalable Question-Answer Generation from Text Corpus](https://dl.acm.org/doi/abs/10.1145/3366423.3380270)
-* [Reinforcement Learning Based Graph-to-Sequence Model for Natural Question Generation](https://arxiv.org/abs/1908.04942)
-* [Joint Learning of Question Answering and Question Generation](https://ieeexplore.ieee.org/abstract/document/8636251)
-* [Ask to Learn: A Study on Curiosity-driven Question Generation](https://www.semanticscholar.org/paper/Ask-to-Learn%3A-A-Study-on-Curiosity-driven-Question-Scialom-Staiano/3d59b1bb545f544ab6c6ed7ab0d0ddd8610533b1)
-* [*Conference paper*: Semantics-Reinforced Networks for Question Generation](https://ecai2020.eu/papers/1579_paper.pdf)
-* [Semantic Graphs for Generating Deep Questions](https://www.aclweb.org/anthology/2020.acl-main.135/)
-* [Populating the knowledge base of a conversational agent: human vs. machine](https://dl.acm.org/doi/abs/10.1145/3297280.3297380)
-* [**Review**: **Automatic question generation](https://onlinelibrary.wiley.com/doi/pdf/10.1002/widm.1382)
-* [**Review**: A Systematic Review of Automatic Question Generation for Educational Purposes](https://link.springer.com/article/10.1007/s40593-019-00186-y)
-* [**Review**: A literature review on question answering techniques, paradigms and systems](https://www.sciencedirect.com/science/article/pii/S131915781830082X)
-* [ERNIE-GEN: An Enhanced Multi-Flow Pre-training and Fine-tuning Framework for Natural Language Generation](https://arxiv.org/pdf/2001.11314.pdf)
+* [2020-Stay Hungry, Stay Focused: Generating Informative and Specific Questions in Information-Seeking Conversations](https://arxiv.org/abs/2004.14530)
+* [2020-Asking Questions the Human Way: Scalable Question-Answer Generation from Text Corpus](https://dl.acm.org/doi/abs/10.1145/3366423.3380270)
+* [2019-Reinforcement Learning Based Graph-to-Sequence Model for Natural Question Generation](https://arxiv.org/abs/1908.04942)
+* [2019-Joint Learning of Question Answering and Question Generation](https://ieeexplore.ieee.org/abstract/document/8636251)
+* [2019-Ask to Learn: A Study on Curiosity-driven Question Generation](https://www.semanticscholar.org/paper/Ask-to-Learn%3A-A-Study-on-Curiosity-driven-Question-Scialom-Staiano/3d59b1bb545f544ab6c6ed7ab0d0ddd8610533b1)
+* [2020-*Conference paper*: Semantics-Reinforced Networks for Question Generation](https://ecai2020.eu/papers/1579_paper.pdf)
+* [2020-Semantic Graphs for Generating Deep Questions](https://www.aclweb.org/anthology/2020.acl-main.135/)
+* [2019-Populating the knowledge base of a conversational agent: human vs. machine](https://dl.acm.org/doi/abs/10.1145/3297280.3297380)
+* [**Review**: 2019-**Automatic question generation](https://onlinelibrary.wiley.com/doi/pdf/10.1002/widm.1382)
+* [**Review**: 2019-A Systematic Review of Automatic Question Generation for Educational Purposes](https://link.springer.com/article/10.1007/s40593-019-00186-y)
+* [**Review**: 2020-A literature review on question answering techniques, paradigms and systems](https://www.sciencedirect.com/science/article/pii/S131915781830082X)
+* [ERNIE-GEN: 2020-An Enhanced Multi-Flow Pre-training and Fine-tuning Framework for Natural Language Generation](https://arxiv.org/pdf/2001.11314.pdf)
 </details>
 
 ## Category theory and ontology logs
 <details>
 <summary>Click Here to expand</summary>
 
-* [Ologs: A Categorical Framework for Knowledge Representation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0024274)
-* [*Knowledge Representation in Bicategories of Relations](https://arxiv.org/pdf/1706.00526.pdf)
-* [*A proposal for ontology formalization based on category theory](https://www.lume.ufrgs.br/bitstream/handle/10183/190183/001088666.pdf?sequence=1&isAllowed=y)
+* [2012-Ologs: A Categorical Framework for Knowledge Representation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0024274)
+* [2017-*Knowledge Representation in Bicategories of Relations](https://arxiv.org/pdf/1706.00526.pdf)
+* [2018-*A proposal for ontology formalization based on category theory](https://www.lume.ufrgs.br/bitstream/handle/10183/190183/001088666.pdf?sequence=1&isAllowed=y)
 </details>
 
 ## General related ML topics
 <details>
 <summary>Click Here to expand</summary>
 
-* [Attention is All You Need](https://paperswithcode.com/paper/attention-is-all-you-need)
-* [** **Review**: A survey on neural relation extraction](https://engine.scichina.com/publisher/scp/journal/SCTS/63/10/10.1007/s11431-020-1673-6?slug=fulltext)
-* [**Review**: Pre-trained models for natural language processing: A survey](https://link.springer.com/article/10.1007/s11431-020-1647-3)
-* [**Review**: Recent advances of neural text generation: Core tasks, datasets, models and challenges](https://link.springer.com/article/10.1007/s11431-020-1622-y)
-* [**Review**: Progress in Neural NLP: Modeling, Learning, and Reasoning](https://www.sciencedirect.com/science/article/pii/S2095809919304928)
-* [**Review**: A review: Knowledge reasoning over knowledge graph](https://www.sciencedirect.com/science/article/pii/S0957417419306669)
-* [** **Review**: Graph-Based Text Representation and Matching: A Review of the State of the Art and Future Challenges](https://ieeexplore.ieee.org/abstract/document/9088989)
-* [**Review**: Review of Text Classification Methods on Deep Learning](https://www.techscience.com/cmc/v63n3/38877)
-* [**Review**: Text Classification Algorithms: A Survey](https://www.mdpi.com/2078-2489/10/4/150)
-* [Understanding the evolution of a scientific field by clustering and visualizing knowledge graphs](https://journals.sagepub.com/doi/full/10.1177/0165551520937915)
-* [Data summarization: a survey](https://link.springer.com/article/10.1007/s10115-018-1183-0)
-* [**Review**: A survey of ontology learning techniques and applications](https://academic.oup.com/database/article/doi/10.1093/database/bay101/5116160)
+* [2017-Attention is All You Need](https://paperswithcode.com/paper/attention-is-all-you-need)
+* [** **Review**: 2020-A survey on neural relation extraction](https://engine.scichina.com/publisher/scp/journal/SCTS/63/10/10.1007/s11431-020-1673-6?slug=fulltext)
+* [**Review**: 2020-Pre-trained models for natural language processing: A survey](https://link.springer.com/article/10.1007/s11431-020-1647-3)
+* [**Review**: 2020-Recent advances of neural text generation: Core tasks, datasets, models and challenges](https://link.springer.com/article/10.1007/s11431-020-1622-y)
+* [**Review**: 2020-Progress in Neural NLP: Modeling, Learning, and Reasoning](https://www.sciencedirect.com/science/article/pii/S2095809919304928)
+* [**Review**: 2020-A review: Knowledge reasoning over knowledge graph](https://www.sciencedirect.com/science/article/pii/S0957417419306669)
+* [** **Review**: 2020-Graph-Based Text Representation and Matching: A Review of the State of the Art and Future Challenges](https://ieeexplore.ieee.org/abstract/document/9088989)
+* [**Review**: 2020-Review of Text Classification Methods on Deep Learning](https://www.techscience.com/cmc/v63n3/38877)
+* [**Review**: 2019-Text Classification Algorithms: A Survey](https://www.mdpi.com/2078-2489/10/4/150)
+* [2020-Understanding the evolution of a scientific field by clustering and visualizing knowledge graphs](https://journals.sagepub.com/doi/full/10.1177/0165551520937915)
+* [2018-Data summarization: a survey](https://link.springer.com/article/10.1007/s10115-018-1183-0)
+* [**Review**: 2018-A survey of ontology learning techniques and applications](https://academic.oup.com/database/article/doi/10.1093/database/bay101/5116160)
 </details>
 
 ## Semantic spaces
