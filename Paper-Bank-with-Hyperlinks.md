@@ -106,8 +106,15 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [2020-A Quantum Expectation Value Based Language Model with Application to Question Answering](https://www.mdpi.com/1099-4300/22/5/533)
 * [2018-Quantum-inspired Complex Word Embedding](https://arxiv.org/pdf/1805.11351.pdf)
 * [2020-Quantum Inspired Word Representation and Computation](https://arxiv.org/pdf/2004.02705.pdf)
-
+</details>
 
 </details>
 
+
+## UMAP 
+<details>
+<summary>Click Here to expand</summary>
+
+* [(original paper) UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction](https://arxiv.org/abs/1802.03426)
+* [Evaluation of Distance Metrics and Spatial Autocorrelation in Uniform Manifold Approximation and Projection Applied to Mass Spectrometry Imaging Data](https://pubs.acs.org/doi/pdf/10.1021/acs.analchem.8b05827)
 </details>
