@@ -118,3 +118,15 @@ Titles of papers, Important pieces are indicated with *, **, or *** according to
 * [2018-(original paper) UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction](https://arxiv.org/abs/1802.03426)
 * [2019-Evaluation of Distance Metrics and Spatial Autocorrelation in Uniform Manifold Approximation and Projection Applied to Mass Spectrometry Imaging Data](https://pubs.acs.org/doi/pdf/10.1021/acs.analchem.8b05827)
 </details>
+
+
+## Concepts in ML Models
+<details>
+<summary>Click Here to expand</summary>
+
+* [2020-On Completeness-aware Concept-Based Explanations in Deep Neural Networks](https://proceedings.neurips.cc//paper/2020/hash/ecb287ff763c169694f682af52c1f309-Abstract.html)
+* [**Review** 2020-Interpretability and Explainability: A Machine Learning Zoo Mini-tour](https://arxiv.org/pdf/2012.01805.pdf)
+* [2020-Now You See Me (CME): Concept-based Model Extraction](https://arxiv.org/pdf/2010.13233.pdf)
+* [2020-Concept Bottleneck Models](https://arxiv.org/pdf/2007.04612.pdf)
+
+</details>
